@@ -1,0 +1,11 @@
+target/
+.idea/
+*.iml
+tools/
+*.log
+*.class
+*.orig
+
+# 前端构建产物（CI / Docker 内自动构建，无需提交）
+frontend/node_modules/
+frontend/dist/

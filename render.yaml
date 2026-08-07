@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: meditation-sleep
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: JAVA_OPTS
+        value: "-Xss512k -XX:MaxRAMPercentage=75"

@@ -1,0 +1,137 @@
+@import './variables.css';
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  font-family: var(--font-body);
+  color: var(--text-primary);
+  background: #0b0f1c;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#app {
+  width: 100%;
+  height: 100%;
+}
+
+/* Page root */
+.page {
+  position: relative;
+  width: var(--page-width);
+  height: var(--page-height);
+  background-color: var(--bg-deep);
+  overflow: hidden;
+}
+
+/* Shared aurora background */
+.aurora-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+/* Gradient overlays */
+.overlay-gradient-home {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(15, 23, 42, 0.3) 0%,
+    rgba(15, 23, 42, 0.08) 20%,
+    rgba(15, 23, 42, 0.55) 48%,
+    rgba(15, 23, 42, 0.92) 78%,
+    rgba(15, 23, 42, 1) 100%
+  );
+  pointer-events: none;
+}
+
+.overlay-gradient-breath {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.76);
+  pointer-events: none;
+}
+
+.overlay-gradient-mix {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.84);
+  pointer-events: none;
+}
+
+.overlay-gradient-report {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.82);
+  pointer-events: none;
+}
+
+/* Safe content area */
+.content-area {
+  position: absolute;
+  top: 62px;
+  left: 0;
+  right: 0;
+  bottom: 95px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 0 20px;
+}
+
+.content-area::-webkit-scrollbar {
+  display: none;
+}
+
+/* Glass card base */
+.glass {
+  background: var(--glass-fill);
+  border: 1px solid var(--glass-stroke);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  box-shadow: 0 36px 70px rgba(0, 0, 0, 0.22), inset 0 1px 2px rgba(255, 255, 255, 0.15);
+}
+
+/* Typography helpers */
+.font-title {
+  font-family: var(--font-title);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.text-primary {
+  color: var(--text-primary);
+}
+
+.text-secondary {
+  color: var(--text-secondary);
+}
+
+/* Gradient button */
+.gradient-btn {
+  background: linear-gradient(90deg, var(--primary-indigo) 0%, var(--accent-violet) 100%);
+  color: var(--text-primary);
+  border: none;
+  border-radius: 27px;
+  box-shadow: 0 24px 50px rgba(124, 58, 237, 0.3);
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(90deg, var(--secondary-indigo) 0%, var(--accent-violet-light) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

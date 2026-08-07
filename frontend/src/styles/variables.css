@@ -1,0 +1,36 @@
+:root {
+  /* Deep space background */
+  --bg-deep: #0f172a;
+  --surface-card: #192134;
+
+  /* Indigo / violet brand */
+  --primary-indigo: #4338ca;
+  --secondary-indigo: #6366f1;
+  --accent-violet: #7c3aed;
+  --accent-violet-light: #a78bfa;
+
+  /* Text */
+  --text-primary: #ffffff;
+  --text-secondary: #94a3b8;
+
+  /* Sleep stages */
+  --stage-deep: #4338ca;
+  --stage-light: #6366f1;
+  --stage-rem: #a78bfa;
+  --stage-awake: #64748b;
+
+  /* Glass */
+  --glass-fill: rgba(255, 255, 255, 0.08);
+  --glass-stroke: rgba(255, 255, 255, 0.12);
+  --glass-fill-strong: rgba(255, 255, 255, 0.1);
+  --shadow-soft: 0 28px 60px rgba(0, 0, 0, 0.25);
+
+  /* Typography */
+  --font-title: 'Lora', serif;
+  --font-body: 'Raleway', sans-serif;
+  --font-status: 'Inter', sans-serif;
+
+  /* Spacing scale */
+  --page-width: 375px;
+  --page-height: 812px;
+}
